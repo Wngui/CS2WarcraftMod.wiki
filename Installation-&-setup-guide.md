@@ -11,7 +11,8 @@ This setup is simplified on Windows, with an [automation script](https://github.
 4. [Download](https://github.com/Wngui/CS2WarcraftMod/releases/latest) the latest Warcraft mod and [add it](https://github.com/Wngui/CS2WarcraftMod?tab=readme-ov-file#setup) to your plugins folder
 5. Run the automation script
 
-It will update Metamod, CounterStrikeSharp and CS2 to the latest versions when run. It can be used to keep everything up-to-date continuously.
+It will update Metamod, CounterStrikeSharp and CS2 to the latest versions when run. 
+It can be run when needed, to keep everything up-to-date.
 
 ## Tools
 Code editor - [Visual Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030&passive=false)
