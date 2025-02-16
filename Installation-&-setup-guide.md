@@ -1,0 +1,14 @@
+Before you can start creating your own class, you need to setup and install a few dependencies
+
+* [Install CS2 dedicated server](https://developer.valvesoftware.com/wiki/Counter-Strike_2/Dedicated_Servers)
+* [Install Metamod/Counterstrike Sharp](https://docs.cssharp.dev/docs/guides/getting-started.html)
+* [Install the Warcraft mod](https://github.com/Wngui/CS2WarcraftMod?tab=readme-ov-file#setup)
+
+Now I've tried to simplify this setup, by creating an [automation script](https://github.com/Wngui/CS2WarcraftMod/blob/master/Tools/update.bat)
+1. [Download](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip) and extract steamcmd
+2. Download the [automation script](https://github.com/Wngui/CS2WarcraftMod/blob/master/Tools/update.bat)
+3. Replace the [top paths](https://github.com/Wngui/CS2WarcraftMod/blob/8fdeecec0761a762376a38266dddf65811b9596d/Tools/update.bat#L4-L5) with the steamcmd path and desired cs2 dedicated server path
+4. [Download](https://github.com/Wngui/CS2WarcraftMod/releases/latest) the latest Warcraft mod and [add it](https://github.com/Wngui/CS2WarcraftMod?tab=readme-ov-file#setup) to your plugins folder
+
+## Tools
+Code editor - https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030&passive=false
