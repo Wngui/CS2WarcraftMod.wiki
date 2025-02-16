@@ -1,7 +1,7 @@
 The following pages contain everything you need to know to start creating your own custom hero classes.
 
 ## Getting started
-* Installation & setup guide
+* [Installation & setup guide](https://github.com/Wngui/CS2WarcraftMod/wiki/Installation-&-setup-guide)
 * Your first hero
 
 ## Documentation
