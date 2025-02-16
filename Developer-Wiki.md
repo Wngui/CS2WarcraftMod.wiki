@@ -1,4 +1,3 @@
-# Welcome to the CS2WarcraftMod developer wiki!<br>
 The following pages contain everything you need to know to start creating your own custom hero classes.
 
 ## Getting started
