@@ -15,4 +15,6 @@ It will update Metamod, CounterStrikeSharp and CS2 to the latest versions when r
 It can be run when needed, to keep everything up-to-date.
 
 ## Tools
-Code editor - [Visual Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030&passive=false)
+Code editor - [Visual Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030&passive=false)<br/>
+Development friendly [Server.cfg](https://github.com/Wngui/CS2WarcraftMod/blob/master/Tools/server-example.cfg)<br/>
+Simple admin plugin, to execute server commands - [Simple admin plugin](https://github.com/daffyyyy/CS2-SimpleAdmin/tree/main)<br/>
