@@ -1,6 +1,6 @@
 # Navigation  
 - Getting started
-- Event handlers
+- [Event handlers](https://github.com/Wngui/CS2WarcraftMod/wiki/Event-handlers)
 - Damage
 - Particles
 - Warcraft Effects
