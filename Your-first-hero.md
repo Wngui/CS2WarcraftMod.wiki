@@ -2,7 +2,7 @@ With all dependencies set up, let's create our first hero!
 
 Inside the *WarcraftPlugin* directory, you'll find a *CustomHeroes* folder—any compatible C# files placed here will automatically load into the plugin.  
 
-## Setup  
+## Dev-kit 
 1. **Download** the *HeroMaker* folder from the repo: [Download](https://download-directory.github.io/?url=https%3A%2F%2Fgithub.com%2FWngui%2FCS2WarcraftMod%2Ftree%2Fmaster%2FTools%2FHeroMaker).  
 2. **Open** `HeroMaker.sln` in Visual Studio.  
 3. **Configure the project**: Double-click the project and update the highlighted path to your own. If *CustomHeroes* doesn't exist, create it. This ensures your hero files are copied to the correct location on build.  
