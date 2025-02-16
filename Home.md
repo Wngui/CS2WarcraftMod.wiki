@@ -2,7 +2,7 @@ The following pages contain everything you need to know to start creating your o
 
 ## Getting started
 * [Installation & setup guide](https://github.com/Wngui/CS2WarcraftMod/wiki/Installation-&-setup-guide)
-* Your first hero
+* [Your first hero](https://github.com/Wngui/CS2WarcraftMod/wiki/Your-first-hero)
 
 ## Documentation
 * Event handlers
