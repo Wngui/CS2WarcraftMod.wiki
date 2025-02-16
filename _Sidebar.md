@@ -1,5 +1,5 @@
 # Navigation  
-- Getting started
+- [Getting started](https://github.com/Wngui/CS2WarcraftMod/wiki#getting-started)
 - [Event handlers](https://github.com/Wngui/CS2WarcraftMod/wiki/Event-handlers)
 - Damage
 - Particles
