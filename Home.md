@@ -6,9 +6,9 @@ The following pages contain everything you need to know to start creating your o
 
 ## Documentation
 * Event handlers
-* Warcraft Effects
 * Damage
 * Particles
+* Warcraft Effects
 * Sound
 * Player Models
 * Spawning props and Trigonometry
