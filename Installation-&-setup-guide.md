@@ -4,7 +4,7 @@ Before you can start creating your own class, you need to setup and install a fe
 * [Install Metamod/Counterstrike Sharp](https://docs.cssharp.dev/docs/guides/getting-started.html)
 * [Install the Warcraft mod](https://github.com/Wngui/CS2WarcraftMod?tab=readme-ov-file#setup)
 
-I've tried to simplify this setup on Windows, by creating an [automation script](https://github.com/Wngui/CS2WarcraftMod/blob/master/Tools/update.bat)
+This setup is simplified on Windows, with an [automation script](https://github.com/Wngui/CS2WarcraftMod/blob/master/Tools/update.bat)
 1. [Download](https://steamcdn-a.akamaihd.net/client/installer/steamcmd.zip) and extract steamcmd
 2. Download the [automation script](https://github.com/Wngui/CS2WarcraftMod/blob/master/Tools/update.bat)
 3. Replace the [top paths](https://github.com/Wngui/CS2WarcraftMod/blob/8fdeecec0761a762376a38266dddf65811b9596d/Tools/update.bat#L4-L5) with the steamcmd path and desired CS2 dedicated server path
