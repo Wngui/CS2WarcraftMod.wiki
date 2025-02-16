@@ -11,4 +11,4 @@ Now I've tried to simplify this setup, by creating an [automation script](https:
 4. [Download](https://github.com/Wngui/CS2WarcraftMod/releases/latest) the latest Warcraft mod and [add it](https://github.com/Wngui/CS2WarcraftMod?tab=readme-ov-file#setup) to your plugins folder
 
 ## Tools
-Code editor - https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030&passive=false
+Code editor - [Visual Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030&passive=false)
