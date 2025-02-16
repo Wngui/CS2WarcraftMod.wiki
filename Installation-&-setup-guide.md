@@ -9,6 +9,9 @@ I've tried to simplify this setup on Windows, by creating an [automation script]
 2. Download the [automation script](https://github.com/Wngui/CS2WarcraftMod/blob/master/Tools/update.bat)
 3. Replace the [top paths](https://github.com/Wngui/CS2WarcraftMod/blob/8fdeecec0761a762376a38266dddf65811b9596d/Tools/update.bat#L4-L5) with the steamcmd path and desired CS2 dedicated server path
 4. [Download](https://github.com/Wngui/CS2WarcraftMod/releases/latest) the latest Warcraft mod and [add it](https://github.com/Wngui/CS2WarcraftMod?tab=readme-ov-file#setup) to your plugins folder
+5. Run the automation script
+
+It will try to update Metamod, CounterStrikeSharp and CS2 to the latest versions when run. It can be used to keep everything up-to-date continuously.
 
 ## Tools
 Code editor - [Visual Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030&passive=false)
