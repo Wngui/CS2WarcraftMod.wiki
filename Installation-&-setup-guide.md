@@ -1,3 +1,4 @@
+## Setup
 Before you can start creating your own class, you need to setup and install a few dependencies
 
 * [Install CS2 dedicated server](https://developer.valvesoftware.com/wiki/Counter-Strike_2/Dedicated_Servers)
