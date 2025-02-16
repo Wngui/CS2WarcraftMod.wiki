@@ -1,6 +1,7 @@
-- [Your first hero](https://github.com/Wngui/CS2WarcraftMod/wiki/Your-first-hero)
-- [Getting started](https://github.com/Wngui/CS2WarcraftMod/wiki#getting-started)
-- [Event handlers](https://github.com/Wngui/CS2WarcraftMod/wiki/Event-handlers)
+- [Installation & Setup](https://github.com/Wngui/CS2WarcraftMod/wiki/Installation-&-setup-guide)
+- [Your First Hero](https://github.com/Wngui/CS2WarcraftMod/wiki/Your-first-hero)
+- [Getting Started](https://github.com/Wngui/CS2WarcraftMod/wiki#getting-started)
+- [Event Handlers](https://github.com/Wngui/CS2WarcraftMod/wiki/Event-handlers)
 - Damage
 - Particles
 - Warcraft Effects
@@ -8,5 +9,5 @@
 - Player Models
 - Spawning props and Trigonometry
 - Ray tracing
-- Collisions and triggers
+- Collisions and Triggers
 - Advanced Geometry
