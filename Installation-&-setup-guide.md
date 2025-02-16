@@ -18,3 +18,8 @@ It can be run when needed, to keep everything up-to-date.
 Code editor - [Visual Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030&passive=false)<br/>
 Development friendly [Server.cfg](https://github.com/Wngui/CS2WarcraftMod/blob/master/Tools/server-example.cfg)<br/>
 Simple admin plugin, to execute server commands - [Simple admin plugin](https://github.com/daffyyyy/CS2-SimpleAdmin/tree/main)<br/>
+
+## Useful CS2 console commands
+`bind <key> mp_restartgame 1` - Restarts the round<br/>
+`bind <key> css_noclip <your name>` - Noclip mode from simple admin plugin<br/>
+`bot_stop 0/1` - Allows bots to move/stop, sv_cheats 1 required<br/>
