@@ -10,7 +10,7 @@ Welcome to the **CS2 Warcraft Mod**! This project brings RPG-style progression, 
 
 ## Useful Links  
 📖 **[Setup Guide](Setup-Guide)** – Step-by-step installation instructions  
-🛠 **[Hero Development](Hero-Development)** – Creating and customizing heroes  
+🛠 **[Hero Development](https://github.com/Wngui/CS2WarcraftMod/wiki/Your-first-hero)** – Creating and customizing heroes  
 📌 **[Documentation]** – Find topics and resources in the navigation bar ➜
 
 ## Contributing  
