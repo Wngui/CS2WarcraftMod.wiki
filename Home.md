@@ -17,5 +17,5 @@ Welcome to the **CS2 Warcraft Mod**! This project brings RPG-style progression, 
 We welcome contributions! Feel free to raise pull requests if you feel something is missing.  
 
 ## Support
-💬 Need help? Join our **[Discord](https://discord.gg/VvD8aUHCNW)**. Or try the [CounterStrikeSharp discord](https://discord.gg/PeUfsVc8H2) for general questions.
+💬 Need help? Join our **[Discord](https://discord.gg/VvD8aUHCNW)**. Or try the **[CounterStrikeSharp discord](https://discord.gg/PeUfsVc8H2)** for general questions.
 
