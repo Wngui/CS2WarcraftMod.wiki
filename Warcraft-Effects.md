@@ -31,7 +31,7 @@ internal class ManaShieldEffect(CCSPlayerController owner, float duration, float
 }
 ```
 
-Create and start the effect, it will run the OnTick command every 1s, and continue until 20s has passed.
+Create and start the effect, it will run OnTick() every 1s, and continue until 20s has passed.
 
 ```csharp
 private void PlayerSpawn(EventPlayerSpawn @event)
