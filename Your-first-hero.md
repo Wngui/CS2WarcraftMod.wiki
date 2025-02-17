@@ -10,6 +10,39 @@ Inside the *WarcraftPlugin* directory, you'll find a *CustomHeroes* folder—any
 4. **Use the example hero** `MonkeyDude.cs` as a base, or create your own. Ensure the namespace remains `WarcraftPlugin.Classes`.  
 
 ## Hero Class Breakdown  
+```csharp   
+public class MonkeyDude : WarcraftClass
+{
+    public override string DisplayName => "MonkeyMan";
+
+    public override Color DefaultColor => Color.GreenYellow;
+
+    public override List<IWarcraftAbility> Abilities => 
+    [
+        new WarcraftAbility("Banana Gun", "Shoots a barrage of bananas that explode on impact."),
+        new WarcraftAbility("Monkey Agility", "Increases movement speed and evasion."),
+        new WarcraftAbility("Primal Roar", "Emits a roar when killing an enemy that stuns nearby enemies."),
+        new WarcraftCooldownAbility("Jungle Fury", "Temporarily increases attack speed and damage.", 60f)
+    ];
+
+    public override void Register()
+    {
+        HookEvent<EventPlayerSpawn>(PlayerSpawn);
+        HookAbility(3, Ultimate);
+    }
+
+    private void PlayerSpawn(EventPlayerSpawn spawn)
+    {
+        Console.WriteLine("MonkeyMan has spawned!");
+    }
+
+    private void Ultimate()
+    {
+        Console.WriteLine("MonkeyMan used ultimate!");
+    }
+}
+```
+
 - **`DisplayName`** – How the hero appears in menus and in-game.  
 - **`DefaultColor`** – Defines hero-related colors in menus and models.  
 - **`Abilities`** – Typically four abilities, each with a name, description, and optional cooldown.  
