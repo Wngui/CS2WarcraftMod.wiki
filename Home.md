@@ -9,7 +9,7 @@ Welcome to the **CS2 Warcraft Mod**! This project brings RPG-style progression, 
 🔄 **Seamless Integration** – Custom classes are dynamically loaded and unloaded during runtime!  
 
 ## Useful Links  
-📖 **[Setup Guide](Setup-Guide)** – Step-by-step installation instructions  
+📖 **[Setup Guide](https://github.com/Wngui/CS2WarcraftMod/wiki/Installation-&-setup-guide)** – Step-by-step installation instructions  
 🛠 **[Hero Development](https://github.com/Wngui/CS2WarcraftMod/wiki/Your-first-hero)** – Creating and customizing heroes  
 📌 **Further Documentation** – Find topics and resources in the navigation bar ➜
 
