@@ -6,7 +6,8 @@ Use the following helper function to create a particle effect:
 ```csharp
 private void PlayerHurtOther(EventPlayerHurtOther @event)
 {
-   var victimPosition = @event.UserId.PlayerPawn.Value.AbsOrigin.Clone();
+   var victim = @event.UserId;
+   var victimPosition = victim.PlayerPawn.Value.AbsOrigin.Clone();
    var fireParticle = "particles/inferno_fx/molotov_fire01_cheap.vpcf";
    var duration = 10f;
    Warcraft.SpawnParticle(victimPosition, fireParticle, duration);
