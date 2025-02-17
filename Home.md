@@ -1,7 +1,6 @@
 # CS2 Warcraft Mod  
 
-Welcome to the **CS2 Warcraft Mod**! This project brings RPG-style progression, heroes, and abilities to Counter-Strike 2 through a custom plugin.  
-
+Welcome to the developer documentation for the **CS2 Warcraft Mod**!
 ## Features  
 🔥 **Custom Heroes** – Create and customize heroes with unique abilities.  
 🛠️ **Easy to use** – Packed with helper functions and quality-of-life features.  
