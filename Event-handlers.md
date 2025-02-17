@@ -1,4 +1,4 @@
-## Event-Driven Architecture
+## Event-Driven
 
 In this environment, your code responds to in-game events by executing designated methods. This event-driven approach lets you add custom behavior based on game-specific actions.
 
