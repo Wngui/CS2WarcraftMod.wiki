@@ -1,5 +1,3 @@
-# Warcraft Effects
-
 Warcraft effects are advanced timers used for abilities with timed effects or triggers at specific intervals. To create an effect, extend the `WarcraftEffect` base class in your hero class. Each effect requires an `owner`, with other base parameters being optional (explained below).
 
 It can look a little scary at first, but I promise you'll get the hang of it quickly!
