@@ -19,6 +19,7 @@ You can run this script anytime to keep everything up to date.
 - **Code Editor** – [Visual Studio](https://visualstudio.microsoft.com/thank-you-downloading-visual-studio/?sku=Community&channel=Release&version=VS2022&source=VSLandingPage&cid=2030&passive=false)  
 - **Development-friendly Config** – [Server.cfg](https://github.com/Wngui/CS2WarcraftMod/blob/master/Tools/server-example.cfg)  
 - **Simple Admin Plugin** – [Execute server commands easily](https://github.com/daffyyyy/CS2-SimpleAdmin/tree/main)  
+- Source2Viewer - [Browse CS2 resource files](https://valveresourceformat.github.io/)
 
 ## Useful CS2 Console Commands  
 ```sh
