@@ -3,7 +3,7 @@
 - [Getting Started](https://github.com/Wngui/CS2WarcraftMod/wiki#getting-started)
 - [Event Handlers](https://github.com/Wngui/CS2WarcraftMod/wiki/Event-handlers)
 - [Damage](https://github.com/Wngui/CS2WarcraftMod/wiki/Damage)
-- Particles
+- [Particles](https://github.com/Wngui/CS2WarcraftMod/wiki/Particles)
 - Warcraft Effects
 - Sound
 - Player Models
