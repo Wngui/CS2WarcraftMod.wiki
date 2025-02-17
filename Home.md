@@ -13,7 +13,7 @@ Welcome to the developer documentation for the **CS2 Warcraft Mod**!
 📌 **Further Documentation** – Find topics and resources in the navigation bar ➜
 
 ## Contributing
-We welcome contributions! Feel free to raise pull requests if you feel something is missing.  
+Contributions are welcome! Feel free to raise pull requests if you feel something is missing.  
 
 ## Support
 💬 Need help? Join our **[Discord](https://discord.gg/VvD8aUHCNW)**. Or try the **[CounterStrikeSharp discord](https://discord.gg/PeUfsVc8H2)** for general questions.
