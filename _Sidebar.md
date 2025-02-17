@@ -4,7 +4,7 @@
 - [Event Handlers](https://github.com/Wngui/CS2WarcraftMod/wiki/Event-handlers)
 - [Damage](https://github.com/Wngui/CS2WarcraftMod/wiki/Damage)
 - [Particles](https://github.com/Wngui/CS2WarcraftMod/wiki/Particles)
-- Warcraft Effects
+- [Warcraft Effects](https://github.com/Wngui/CS2WarcraftMod/wiki/Warcraft-Effects)
 - Sound
 - Player Models
 - Spawning props and Trigonometry
