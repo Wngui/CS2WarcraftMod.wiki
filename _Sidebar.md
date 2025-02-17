@@ -5,7 +5,7 @@
 - [Damage](https://github.com/Wngui/CS2WarcraftMod/wiki/Damage)
 - [Particles](https://github.com/Wngui/CS2WarcraftMod/wiki/Particles)
 - [Warcraft Effects](https://github.com/Wngui/CS2WarcraftMod/wiki/Warcraft-Effects)
-- Sounds
+- [Sounds](https://github.com/Wngui/CS2WarcraftMod/wiki/Sounds)
 - Custom Player Models
 - Spawning props and Trigonometry
 - Ray tracing
