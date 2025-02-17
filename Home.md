@@ -11,7 +11,7 @@ Welcome to the **CS2 Warcraft Mod**! This project brings RPG-style progression, 
 ## Useful Links  
 📖 **[Setup Guide](Setup-Guide)** – Step-by-step installation instructions  
 🛠 **[Hero Development](Hero-Development)** – Creating and customizing heroes  
-📌 **[Documentation](Advanced-Topics)** – Find topics and resources in the navigation bar
+📌 **[Documentation]** – Find topics and resources in the navigation bar ➜
 
 ## Contributing  
 We welcome contributions! Feel free to raise pull requests if you feel something is missing.  
