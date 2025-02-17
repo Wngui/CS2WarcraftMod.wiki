@@ -36,8 +36,8 @@ The editor will suggest available events when you start typing `Event` in the ho
 Proper validity checks are **crucial** to prevent **exceptions** or **server crashes**.  
 
 ### **Key Checks to Use:**  
-- `player.IsValid()` → Ensures **both** the player and pawn are valid.  
-- `player.IsAlive()` → Same as `IsValid()`, but **also** checks if the pawn is alive.  
+- `player.IsValid()` → Ensures the player is valid.  
+- `player.IsAlive()` → Same as `IsValid()`, but **also** checks if the player is alive.  
 
 ### **Warning ⚠️**  
 **Never** reference events directly inside **anonymous timer functions**—this will lead to crashes!  
