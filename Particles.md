@@ -1,4 +1,3 @@
-## Particle Effects ✨  
 Particles can spice up your abilities, serving as visual effects in the game world.  
 
 ### **Spawning a Particle Effect**  
