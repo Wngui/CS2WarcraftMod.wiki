@@ -2,7 +2,7 @@
 - [Your First Hero](https://github.com/Wngui/CS2WarcraftMod/wiki/Your-first-hero)
 - [Getting Started](https://github.com/Wngui/CS2WarcraftMod/wiki#getting-started)
 - [Event Handlers](https://github.com/Wngui/CS2WarcraftMod/wiki/Event-handlers)
-- Damage
+- [Damage](https://github.com/Wngui/CS2WarcraftMod/wiki/Damage)
 - Particles
 - Warcraft Effects
 - Sound
