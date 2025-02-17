@@ -1,4 +1,4 @@
-- [Installation & Setup](https://github.com/Wngui/CS2WarcraftMod/wiki/Installation-&-setup-guide)
+- [Setup Guide](https://github.com/Wngui/CS2WarcraftMod/wiki/Installation-&-setup-guide)
 - [Your First Hero](https://github.com/Wngui/CS2WarcraftMod/wiki/Your-first-hero)
 - [Getting Started](https://github.com/Wngui/CS2WarcraftMod/wiki#getting-started)
 - [Event Handlers](https://github.com/Wngui/CS2WarcraftMod/wiki/Event-handlers)
