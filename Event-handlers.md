@@ -1,5 +1,3 @@
-## Event-Driven
-
 When implementing your custom hero, you often want to respond to in-game events by executing designated methods. This event-driven approach lets you add custom behavior based on game-specific actions.
 
 ### Registering Event Hooks
