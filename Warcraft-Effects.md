@@ -53,7 +53,7 @@ Effects are automatically destroyed on these events:
 - Round end
 - Owner changes race
 - Owner disconnects
-- Owner spawns (effects are destroyed before `EventPlayerSpawn`).
+- Owner spawns (effects are destroyed before `EventPlayerSpawn` triggers).
 
 You can customize destruction conditions in the base constructor, e.g.:
 
