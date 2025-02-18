@@ -63,6 +63,20 @@ You can customize destruction conditions in the base constructor, e.g.:
 ## Manual Destruction
 To end an effect early, call `Destroy()`.
 
+## Getting Active Effects
+
+To get a list of globally active effects, you can use this method:
+
+```csharp
+WarcraftPlugin.Instance.EffectManager.GetEffects();
+```
+
+or if you're looking for a particular effect type, owned by you:
+
+```csharp
+WarcraftPlugin.Instance.EffectManager.GetEffectsByType<FlameStrikeEffect>().Where(x => x.Owner.Handle == Player.Handle);
+```
+
 ## Best Practices & Tips
 
 - Always refer to property names (e.g., `Owner`) instead of constructor values (e.g., `owner`) to avoid warnings.
