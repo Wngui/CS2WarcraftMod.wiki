@@ -17,7 +17,7 @@ Note that not all models have physics properties. A trick to using a non-physics
 
 ## Spawning in Front of Player
 
-Right now, we're spawning the prop inside the player, which is not super useful. In most cases, you want to spawn something in front of the player, in the direction they're looking. There's a helper function for that:
+Right now, we're spawning the prop inside the player, which is not super useful. In most cases, you want to spawn something in front of the player, in the direction they're looking:
 
 ```csharp
 var distance = 10;
