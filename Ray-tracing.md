@@ -9,7 +9,7 @@ Vector result = Player.RayTrace(drawResult: true);
 ```
 
 <img src="https://github.com/user-attachments/assets/9daa10e7-5085-4375-bc83-abe3e8d50cbf" alt="Ray Trace Example" width="50%" /><br/>
-*The ray hits the car in the distance, returning the exact endpoint it collided with the car.*
+*The ray hits the car in the distance, and returns the exact position of the collision.*
 
 ## Tracing Towards a Point
 
