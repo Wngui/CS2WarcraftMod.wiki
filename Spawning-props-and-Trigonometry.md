@@ -27,9 +27,9 @@ Vector positionInFront = Player.CalculatePositionInFront(new Vector(distance, di
 
 The easiest way to illustrate what's going on, is with a picture:
 
-![image](https://github.com/user-attachments/assets/b68898a3-08a7-4a3a-97a0-884f89275811)
 - The **red line** is the distance.
 - The **green line** is the height.
+![image](https://github.com/user-attachments/assets/b68898a3-08a7-4a3a-97a0-884f89275811)
 
 You can also specify different distances for `x` and `y`, which become offsets if you want to position the prop slightly to the left or right.
 
