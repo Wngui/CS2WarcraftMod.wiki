@@ -7,7 +7,7 @@
 - [Warcraft Effects](https://github.com/Wngui/CS2WarcraftMod/wiki/Warcraft-Effects)
 - [Props and Velocity](https://github.com/Wngui/CS2WarcraftMod/wiki/Props-and-Velocity)
 - [Collisions and Triggers](https://github.com/Wngui/CS2WarcraftMod/wiki/Collisions-and-Triggers)
-- Ray tracing
+- [Ray tracing](https://github.com/Wngui/CS2WarcraftMod/wiki/Ray-tracing)
 - Advanced Geometry
 - [Sounds](https://github.com/Wngui/CS2WarcraftMod/wiki/Sounds)
 - Custom Player Models
