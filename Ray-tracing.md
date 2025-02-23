@@ -34,7 +34,7 @@ else
 }
 ```
 
-*We check if the ball's collision box contains the result, to determine if there's a clear line of sight.*
+*We check if the ball's collision box contains the point where the trace ended, to determine if there's a clear line of sight.*
 
 ![Line of Sight Example 1](https://github.com/user-attachments/assets/f2c184e7-be0d-424a-a2ac-f64a7a0ddb86)
 ![Line of Sight Example 2](https://github.com/user-attachments/assets/85891ec9-59da-4d21-9b1f-918e64882714)
