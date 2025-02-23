@@ -6,7 +6,7 @@
 - [Particles](https://github.com/Wngui/CS2WarcraftMod/wiki/Particles)
 - [Warcraft Effects](https://github.com/Wngui/CS2WarcraftMod/wiki/Warcraft-Effects)
 - [Sounds](https://github.com/Wngui/CS2WarcraftMod/wiki/Sounds)
-- [Props and Velocity](https://github.com/Wngui/CS2WarcraftMod/wiki/Spawning-props-and-Trigonometry)
+- [Props and Velocity](https://github.com/Wngui/CS2WarcraftMod/wiki/Props-and-Velocity)
 - [Collisions and Triggers](https://github.com/Wngui/CS2WarcraftMod/wiki/Collisions-and-Triggers)
 - Ray tracing
 - Advanced Geometry
