@@ -6,8 +6,10 @@ Spawning props with physics properties can be done like so:
 var prop = Utilities.CreateEntityByName<CPhysicsPropMultiplayer>("prop_physics_multiplayer");
 prop.SetModel("models/props/cs_italy/bananna.vmdl");
 prop.DispatchSpawn();
+
 // Optional prop rotation, here it's 90 degrees offset from the player's eye angles
 var rotation = new QAngle(0, Owner.PlayerPawn.Value.EyeAngles.Y + 90, 0);
+
 prop.Teleport(Player.PlayerPawn.Value.AbsOrigin.Add(z: 35), rotation, new Vector());
 ```
 
