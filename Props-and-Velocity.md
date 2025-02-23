@@ -10,7 +10,7 @@ prop.DispatchSpawn();
 // Optional prop rotation, here it's 90 degrees offset from the player's eye angles
 var rotation = new QAngle(0, Owner.PlayerPawn.Value.EyeAngles.Y + 90, 0);
 
-prop.Teleport(Player.PlayerPawn.Value.AbsOrigin.Add(z: 35), rotation, new Vector());
+prop.Teleport(Player.PlayerPawn.Value.AbsOrigin.Clone().Add(z: 35), rotation, new Vector());
 ```
 
 Ensure the props are preloaded, add the following line to your custom class
