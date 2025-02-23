@@ -7,7 +7,7 @@
 - [Warcraft Effects](https://github.com/Wngui/CS2WarcraftMod/wiki/Warcraft-Effects)
 - [Sounds](https://github.com/Wngui/CS2WarcraftMod/wiki/Sounds)
 - [Spawning props and Trigonometry](https://github.com/Wngui/CS2WarcraftMod/wiki/Spawning-props-and-Trigonometry)
-- Ray tracing
 - Collisions and Triggers
+- Ray tracing
 - Advanced Geometry
 - Custom Player Models
