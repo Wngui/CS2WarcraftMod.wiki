@@ -27,14 +27,14 @@ Right now, we're spawning the prop inside the player, which is not super useful.
 ```csharp
 var distance = 10;
 var height = 60;
-Vector positionInFront = Player.CalculatePositionInFront(new Vector(distance, distance, height));
+Vector positionInFront = Player.CalculatePositionInFront(distance, height));
 ```
 
 **Red line** is the distance. <br/>
 **Green line** is the height.
 ![image](https://github.com/user-attachments/assets/b68898a3-08a7-4a3a-97a0-884f89275811)
 
-You can also specify different distances for `x` and `y`, which become offsets if you want to position the prop slightly to the left or right.
+You can also specify the `horizontalOffset` if you want to position the prop slightly to the left or right.
 
 ## Applying Velocity Away from Player
 
