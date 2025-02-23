@@ -34,7 +34,7 @@ You can also specify different distances for `x` and `y`, which become offsets i
 
 ## Applying Velocity Away from Player
 
-Now this is great and all, but we want to see this prop go flying. Of course, you can always adjust the prop's velocity properties manually, but if you want to launch it away from the player's viewing angles, here's how:
+Now this is fine, but we want to see this prop go flying! You can always adjust the prop's velocity properties manually, but if you want to launch it away from the player's viewing angles, here's how:
 
 ```csharp
 var power = 1800;
@@ -42,11 +42,11 @@ Vector velocity = Player.CalculateVelocityAwayFromPlayer(power);
 prop.Teleport(null, null, velocity);
 ```
 
-I use `Teleport` here to apply the velocity, as it's a quick way to do it. It can also be used to adjust the rotation and position.
+`Teleport` is used here to apply the velocity, as it's a quick way to do it. It can also be used to apply rotation and position.
 
 ## Applying Velocity from A to B
 
-If you want to launch the prop towards a specific entity or position, you can use another helper function:
+If you want to launch the prop towards a specific entity or position, you can use:
 
 ```csharp
 var propPosition = prop.AbsOrigin;
@@ -56,4 +56,4 @@ Vector velocity = Warcraft.CalculateTravelVelocity(propPosition, target, time);
 prop.Teleport(null, null, velocity);
 ```
 
-You supply the origin, target, and time. The lower the `time` value, the quicker it travels towards the target.
+Supply the origin, target, and time. The lower the `time` value, the quicker it travels towards the target.
