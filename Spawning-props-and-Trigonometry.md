@@ -13,7 +13,7 @@ var rotation = new QAngle(0, Owner.PlayerPawn.Value.EyeAngles.Y + 90, 0);
 prop.Teleport(Player.PlayerPawn.Value.AbsOrigin.Add(z: 35), rotation, new Vector());
 ```
 
-Note that not all models have physics properties. A trick to using a non-physics model and applying physics to it is to spawn a known physics prop, make it invisible, then use `SetParent` to attach the non-physics model to the invisible physics model.
+**Tip:** Not all models have physics properties. To add physics to a non-physics model, spawn a physics-enabled prop, make it invisible, and use `SetParent` to attach the non-physics model to it.
 
 ## Spawning in Front of Player
 
