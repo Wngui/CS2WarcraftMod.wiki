@@ -16,7 +16,7 @@ Vector result = Player.RayTrace(drawResult: true);
 You can also trace from one position to another to check for a clear line of sight. For example, checking if the player can see the soccer ball in Dust2:
 
 ```csharp
-var ball = Utilities.FindAllEntitiesByDesignerName<CPhysicsPropMultiplayer>("prop_physics_multiplayer").FirstOrDefault();
+var ball = Utilities.FindAllEntitiesByDesignerName<CPhysicsPropMultiplayer>("prop_physics_multiplayer").First();
 var ballPosition = ball.AbsOrigin;
 
 // Calculate a position slightly ahead of the player, avoiding their collision box.
