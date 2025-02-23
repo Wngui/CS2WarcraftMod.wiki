@@ -13,6 +13,11 @@ var rotation = new QAngle(0, Owner.PlayerPawn.Value.EyeAngles.Y + 90, 0);
 prop.Teleport(Player.PlayerPawn.Value.AbsOrigin.Add(z: 35), rotation, new Vector());
 ```
 
+Ensure the props are preloaded, add the following line to your custom class
+```csharp
+public override List<string> PreloadResources => ["models/props/cs_italy/bananna.vmdl"];
+``` 
+
 **Tip:** Not all models have physics properties. To add physics to a non-physics model, spawn a physics-enabled prop, make it invisible, and use `SetParent` to attach the non-physics model to it.
 
 ## Spawning in Front of Player
