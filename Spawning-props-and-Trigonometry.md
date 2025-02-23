@@ -25,7 +25,7 @@ var height = 60;
 Vector positionInFront = Player.CalculatePositionInFront(new Vector(distance, distance, height));
 ```
 
-I think the easiest way to illustrate this is with a picture:
+The easiest way to illustrate what's going on, is with a picture:
 
 ![image](https://github.com/user-attachments/assets/b68898a3-08a7-4a3a-97a0-884f89275811)
 
