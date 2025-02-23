@@ -35,7 +35,7 @@ public override void OnTick()
 }
 ```
 
-In this example, we've placed the logic in the `OnTick` method of a `WarcraftEffect` to ensure continuous checking, but this depends on your use case.
+In this example, we've placed the check in the `OnTick` method of a `WarcraftEffect` to ensure continuous checking, but this depends on your use case.
 
 ### Player Collision Box
 
