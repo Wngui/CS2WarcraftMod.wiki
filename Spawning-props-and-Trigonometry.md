@@ -43,6 +43,9 @@ prop.Teleport(null, null, velocity);
 
 `Teleport` is used here to apply the velocity, as it's a quick way to do it. It can also be used to apply rotation and position.
 
+![image](https://github.com/user-attachments/assets/e6d44932-3bd8-4363-aadd-454792ffff95)
+
+
 ## Applying Velocity from A to B
 
 If you want to launch the prop towards a specific entity or position, you can use:
@@ -56,3 +59,5 @@ prop.Teleport(null, null, velocity);
 ```
 
 Supply the origin, target, and time. The lower the `time` value, the quicker it travels towards the target.
+
+![image](https://github.com/user-attachments/assets/1cf5c22e-bd53-486f-a3d5-90841f100aab)
