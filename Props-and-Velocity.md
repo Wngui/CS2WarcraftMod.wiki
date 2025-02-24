@@ -31,9 +31,7 @@ var height = 60;
 Vector positionInFront = Player.CalculatePositionInFront(distance, height));
 ```
 
-**Red line** is the distance. <br/>
-**Green line** is the height.
-![image](https://github.com/user-attachments/assets/b68898a3-08a7-4a3a-97a0-884f89275811)
+![image](https://github.com/user-attachments/assets/0649af1a-ce78-4083-86d0-45e5546ec6f6)
 
 You can also specify the `horizontalOffset` if you want to position the prop slightly to the left or right.
 
