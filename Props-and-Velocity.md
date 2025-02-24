@@ -22,7 +22,7 @@ public override List<string> PreloadResources => ["models/props/cs_italy/bananna
 
 ## Spawning in Front of Player
 
-Right now, we're spawning the prop inside the player, which is not super useful. In most cases, you want to spawn something in front of the player, in the direction they're looking:
+In most cases, you want to spawn something in front of the player, in the direction they're looking:
 
 ```csharp
 var distance = 10;
