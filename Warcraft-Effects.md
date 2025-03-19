@@ -61,8 +61,8 @@ You can customize destruction conditions in the base constructor, e.g.:
 /*..*/ : WarcraftEffect(owner, destroyOnDeath: false)
 ```
 ## Manual Destruction
-To end an effect early, call `Destroy()`.
-By default the `OnFinish()` method is also called when an effect is destroyed, this can be toggled with the flag `finishOnDestroy`
+To end an effect early, call `Destroy()`.<br>
+By default the `OnFinish()` method is also executed when an effect is destroyed, this can be toggled with the flag `finishOnDestroy`
 
 ## Getting Active Effects
 
