@@ -11,4 +11,4 @@
 - Advanced Geometry
 - [Sounds](https://github.com/Wngui/CS2WarcraftMod/wiki/Sounds)
 - Custom Player Models
-- Localization
+- [Localization](https://github.com/Wngui/CS2WarcraftMod/wiki/Localization)
