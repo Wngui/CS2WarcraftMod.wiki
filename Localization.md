@@ -1,9 +1,13 @@
-The plugin uses a localization system to display in-game text. This allows for multi-language support by storing translated text in JSON files.
+The plugin uses a localization system to display in-game text, enabling multi-language support through JSON-based translation files.
+
+The language shown to players is determined by the server’s configured language. You can change this setting in the core.json file located at:
+
+`.\addons\counterstrikesharp\configs\core.json`
 
 ## How Localization Works
 
 Translation files are located in `addons/counterstrikesharp/plugins/WarcraftPlugin/lang/`
-The naming follows the [2 letter ISO schema](https://localizely.com/iso-639-1-list/).
+The naming follows a [2 letter ISO code](https://localizely.com/iso-639-1-list/).
 ```
 en.json (English)
 ru.json (Russian)
