@@ -37,4 +37,6 @@ particle = Warcraft.SpawnParticle(victimPosition, fireParticle, duration);
 particle.SetParent(victim);
 ``` 
 
-This keeps the particle effect **locked to the player's position**, moving with them automatically.  
+This keeps the particle effect **locked to the player's position**, moving with them automatically.
+<img width="839" height="322" alt="particle" src="https://github.com/user-attachments/assets/dd0c4288-760a-40b9-b6b6-07e31800d6ef" />
+
